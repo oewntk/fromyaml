@@ -199,6 +199,6 @@ class LexParser(
         private const val KEY_PRONUNCIATION_VARIETY = "variety"
         private const val KEY_PRONUNCIATION_VALUE = "value"
 
-        val VALID_SENSE_RELATIONS = (SENSE_RELATIONS.toSet() - INVERSE_SENSE_RELATIONS.values.toSet()).toTypedArray()
+        val VALID_SENSE_RELATIONS = SENSE_RELATIONS
     }
 }
