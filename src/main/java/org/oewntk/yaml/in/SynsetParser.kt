@@ -149,6 +149,6 @@ class SynsetParser(
         private const val KEY_EXAMPLE_SOURCE = "source"
         private const val KEY_EXAMPLE_TEXT = "text"
 
-        val VALID_SYNSET_RELATIONS = (SYNSET_RELATIONS.toSet() - INVERSE_SYNSET_RELATIONS.values.toSet()).toTypedArray()
+        val VALID_SYNSET_RELATIONS = SYNSET_RELATIONS
     }
 }
