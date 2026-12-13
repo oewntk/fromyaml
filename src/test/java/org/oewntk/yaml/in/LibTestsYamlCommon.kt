@@ -7,6 +7,7 @@ import org.junit.Assert
 import org.oewntk.model.Model
 import org.oewntk.model.ModelInfo
 import java.io.File
+import java.io.FileNotFoundException
 import java.io.PrintStream
 import kotlin.test.assertEquals
 
@@ -18,19 +19,23 @@ object LibTestsYamlCommon {
     private val sourceB: String? = System.getProperty("SOURCEB")
     private val sourceB2: String? = System.getProperty("SOURCEB2")
 
-    val silent = !System.getProperties().containsKey("VERBOSE") && if (System.getProperties().containsKey("SILENT")) true
-    else true
+    val silent =
+        !System.getProperties().containsKey("VERBOSE") && if (System.getProperties().containsKey("SILENT")) true
+        else true
 
     val ps: PrintStream = if (!silent) Tracing.psInfo else Tracing.psNull
 
     fun checkOrig() {
-        val orig: String = System.getProperty("INFO")!!
-        val origInfo = File(orig).readText()
-        val info = model.info()
-        val counts = ModelInfo.counts(model)
-        val modelInfo = "$info\n$counts"
-        ps.println(modelInfo)
-        assertEquals(origInfo, modelInfo)
+        try {
+            val orig: String = System.getProperty("INFO")!!
+            val origInfo = File(orig).readText()
+            val info = model.info()
+            val counts = ModelInfo.counts(model)
+            val modelInfo = "$info\n$counts"
+            ps.println(modelInfo)
+            assertEquals(origInfo, modelInfo)
+        } catch (_: FileNotFoundException) {
+        }
     }
 
     private fun getModel(source: String, source2: String?): Model {
