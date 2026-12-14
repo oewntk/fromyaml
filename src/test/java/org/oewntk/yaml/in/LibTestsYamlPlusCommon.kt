@@ -12,8 +12,7 @@ object LibTestsYamlPlusCommon {
 
     private val source: String? = System.getProperty("SOURCEPLUS")
 
-    val silent = !System.getProperties().containsKey("VERBOSE") && if (System.getProperties().containsKey("SILENT")) true
-    else true
+    private val silent = !System.getProperties().containsKey("VERBOSE") && System.getProperties().containsKey("SILENT")
 
     val ps: PrintStream = if (!silent) Tracing.psInfo else Tracing.psNull
 
