@@ -15,6 +15,10 @@
       <excludeFolder url="file://$MODULE_DIR$/yaml2" />
       <excludeFolder url="file://$MODULE_DIR$/yamlplus" />
       <excludeFolder url="file://$MODULE_DIR$/yamlplusplus" />
+      <excludeFolder url="file://$MODULE_DIR$/out-base" />
+      <excludeFolder url="file://$MODULE_DIR$/out-base_nids" />
+      <excludeFolder url="file://$MODULE_DIR$/out-plus" />
+      <excludeFolder url="file://$MODULE_DIR$/out-plus_nids" />
     </content>
   </component>
 </module>
