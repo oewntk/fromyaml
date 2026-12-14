@@ -4,7 +4,6 @@
 package org.oewntk.yaml.`in`
 
 import org.oewntk.model.*
-import org.oewntk.model.Relation.Companion.INVERSE_SYNSET_RELATIONS
 import org.oewntk.model.Relation.Companion.SYNSET_RELATIONS
 import org.oewntk.model.SynsetId.Companion.isSynsetId
 import org.oewntk.yaml.`in`.YamlUtils.assertKeysIn
