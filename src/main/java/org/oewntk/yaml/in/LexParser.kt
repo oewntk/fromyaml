@@ -53,6 +53,7 @@ class LexParser(
                     KEY_LEX_SENSE,
                     KEY_LEX_PRONUNCIATION,
                     KEY_LEX_FORM,
+                    KEY_LEX_LEXFILE,
                 )
                 if (DUMP) {
                     dumpMap(lexMap)
@@ -183,6 +184,7 @@ class LexParser(
         private const val KEY_LEX_SENSE = "sense"
         private const val KEY_LEX_PRONUNCIATION = "pronunciation"
         private const val KEY_LEX_FORM = "form"
+        private const val KEY_LEX_LEXFILE = "lexfile"
 
         private const val KEY_SENSE_ID = "id"
         private const val KEY_SENSE_SYNSET = "synset"
